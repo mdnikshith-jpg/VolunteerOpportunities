@@ -1,0 +1,75 @@
+# VolunteerConnect - System Requirements & Dependencies
+# Academic Engineering Project: Volunteering Management System for NGOs
+# Target Environment: Node.js (v18+ or v20+), npm / bun runtime
+
+==============================================================================
+1. RUNTIME & SYSTEM REQUIREMENTS
+==============================================================================
+node >= 18.0.0
+npm >= 9.0.0
+browser: Modern evergreen web browsers (Chrome 110+, Firefox 110+, Safari 16+, Edge 110+)
+database: Local Relational Persistent Storage Engine (Browser IndexedDB + LocalStorage ACID-compliant schema with Schema Validation and Foreign Key Integrity)
+
+==============================================================================
+2. PRODUCTION NPM PACKAGES & MODULES (package.json)
+==============================================================================
+# UI Framework & Core React
+react@^19.0.1
+react-dom@^19.0.1
+
+# High-Performance Animation Engine (60fps Spring physics, gesture states, transitions)
+motion@^12.23.24
+
+# Iconography
+lucide-react@^0.546.0
+
+# Styling Engine (Tailwind CSS v4 with modern theme tokens)
+tailwindcss@^4.3.3
+@tailwindcss/vite@^4.3.3
+autoprefixer@^10.4.21
+
+# Server & Utility Modules
+express@^4.21.2
+dotenv@^17.2.3
+
+# AI & Extension Interfaces
+@google/genai@^2.4.0
+
+==============================================================================
+3. BUILD & DEVELOPMENT MODULES
+==============================================================================
+vite@^8.3.0
+@vitejs/plugin-react@^6.1.1
+typescript@^7.0.2
+tsx@^4.21.0
+esbuild@^0.25.0
+@types/node@^22.14.0
+@types/react@^19.3.0
+@types/react-dom@^19.3.0
+@types/express@^4.17.21
+
+==============================================================================
+4. PYTHON EQUIVALENTS / ACADEMIC AUDIT TOOLING (If building companion scripts)
+==============================================================================
+# Optional companion backend modules (for academic presentation / viva analysis):
+fastapi>=0.110.0
+uvicorn>=0.28.0
+pydantic>=2.6.0
+sqlalchemy>=2.0.28
+pytest>=8.0.0
+python-dotenv>=1.0.1
+
+==============================================================================
+5. INSTALLATION INSTRUCTIONS
+==============================================================================
+# Step 1: Install all project dependencies
+npm install
+
+# Step 2: Launch the development application (runs on http://localhost:3000)
+npm run dev
+
+# Step 3: Run TypeScript type checker / linter
+npm run lint
+
+# Step 4: Build optimized production bundle
+npm run build

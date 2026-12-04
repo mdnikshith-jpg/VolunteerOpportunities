@@ -1,0 +1,6 @@
+{
+  "name": "VolunteerConnect",
+  "description": "A centralized volunteering management platform connecting NGOs and volunteers with opportunity discovery, registration workflows, and role-based access control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
